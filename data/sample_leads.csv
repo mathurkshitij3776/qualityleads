@@ -1,0 +1,16 @@
+company_name,domain,country,industry,employees,employees_6mo_ago,job_postings_90d,news_mentions_90d,news_sentiment_90d,linkedin_followers,last_enriched_at,estimated_revenue
+Acme Labs,acmelabs.com,USA,Health,50,35,8,4,0.2,1200,2025-09-10,2500000
+BetaSoft,betasoft.io,USA,SaaS,120,110,3,1,-0.1,4500,2025-08-01,5500000
+ClearPath Solutions,clearpath.co,UK,Logistics,75,70,12,6,0.4,2100,2025-10-02,3200000
+DataMingle,datamingle.ai,USA,AI,18,10,6,8,0.6,900,2025-09-25,900000
+EduGrow,edugrow.in,India,EdTech,32,30,1,0,0.0,400,2025-07-10,600000
+FinEdge,finedge.co,UK,FinTech,220,200,25,10,0.1,15000,2025-10-01,18000000
+GreenGrid,greengrid.energy,France,Energy,45,30,5,2,0.0,600,2025-08-15,1800000
+HealthBridge,healthbridge.org,USA,Health,300,280,30,15,0.3,22000,2025-10-05,40000000
+InnoRetail,innoretail.co,USA,Retail,12,8,2,0,0.0,150,2025-06-21,350000
+Jupiter Labs,jupiterlabs.io,USA,Biotech,80,60,10,3,0.2,3000,2025-09-12,5000000
+KhanaKart,khanakart.in,India,Logistics,40,38,1,0,-0.2,200,2025-05-30,800000
+LinearWorks,linearworks.dev,USA,DevTools,9,7,0,0,0.0,80,2025-04-01,120000
+MarketPulse,marketpulse.com,UK,Marketing,65,60,4,2,0.1,1100,2025-08-18,2200000
+NimbleHR,nimblehr.co,USA,HRTech,27,20,7,5,0.5,950,2025-09-15,1200000
+Omega Manufacturing,omega-mfg.com,France,Manufacturing,150,130,6,1,-0.3,4000,2025-07-20,9000000
